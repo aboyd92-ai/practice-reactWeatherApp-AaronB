@@ -1,0 +1,35 @@
+.app {
+  max-width: 500px;
+  margin: 20px auto;
+  font-family: Arial, sans-serif;
+  padding: 10px;
+}
+
+h1 {
+  text-align: center;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  margin-bottom: 5px;
+}
+
+button {
+  padding: 6px 10px;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+.scroll-btn {
+  margin: 15px 0;
+}
+
+.details-section {
+  margin-top: 10px;
+  border-top: 1px solid #ccc;
+  padding-top: 10px;
+}
